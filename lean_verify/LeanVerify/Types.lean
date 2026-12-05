@@ -1,12 +1,6 @@
+-- Grounded in albert-sabin-ai (programs/launchpad/src/lib.rs, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=SABIN)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def albert_sabin_aiInitialPrice : Nat := 100000
+def albert_sabin_aiSlope : Nat := 10
+def albert_sabin_aiDecimals : Nat := 9
 end LeanVerify
